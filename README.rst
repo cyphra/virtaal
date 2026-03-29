@@ -1,3 +1,4 @@
+
 Introduction
 ------------
 Virtaal is a graphical program for doing translation. It is meant to be easy
